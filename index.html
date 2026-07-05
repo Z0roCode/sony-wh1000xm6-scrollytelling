@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sony WH-1000XM6 | Silence, Perfected.</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Experience the next generation of sound. Sony WH-1000XM6 wireless noise-cancelling headphones featuring re-engineered audio clarity, real-time adaptive isolation, and ultimate comfort.">
+  <meta name="keywords" content="Sony WH-1000XM6, noise-cancelling, headphones, premium audio, Sony flagship, audio engineering">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div id="preloader" class="preloader-overlay">
+    <div class="preloader-content">
+      <!-- Pulsing Sony Branding -->
+      <div class="brand-logo-pulse" id="preloader-logo">SONY</div>
+      <div class="loader-track">
+        <div class="loader-bar" id="preloader-bar"></div>
+      </div>
+      <div class="loader-percentage" id="preloader-percentage">0%</div>
+      <div class="loader-status">Preloading High-Resolution Engineering Sequence...</div>
+    </div>
+  </div>
+
+  <!-- Apple-Style Translucent Sticky Navbar -->
+  <nav id="navbar" class="nav-container">
+    <div class="nav-content">
+      <!-- Left: Logo -->
+      <div class="nav-logo-group">
+        <span class="nav-logo-brand">SONY</span>
+        <span class="nav-logo-product">WH-1000XM6</span>
+      </div>
+      
+      <!-- Center: Links -->
+      <ul class="nav-links">
+        <li><a href="#overview" class="nav-link-item active" id="nav-link-overview">Overview</a></li>
+        <li><a href="#technology" class="nav-link-item" id="nav-link-technology">Technology</a></li>
+        <li><a href="#noise-cancelling" class="nav-link-item" id="nav-link-noise">Noise Cancelling</a></li>
+        <li><a href="#specs" class="nav-link-item" id="nav-link-specs-btn">Specs</a></li>
+      </ul>
+      
+      <!-- Right: CTA -->
+      <div class="nav-cta-group">
+        <a href="#preorder" class="nav-cta-btn" id="nav-cta-preorder">Pre-Order</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Scroll Container -->
+  <main class="scrollytelling-container" id="scroll-main">
+    
+    <!-- Sticky Viewport -->
+    <div class="sticky-viewport">
+      
+      <!-- Canvas for image-sequence rendering -->
+      <canvas id="scrolly-canvas"></canvas>
+
+      <!-- Soft background glow behind the headphones -->
+      <div class="ambient-vignette"></div>
+      <div class="ambient-radial-glow" id="dynamic-glow"></div>
+
+      <!-- Scroll indicator (only visible on hero beat) -->
+      <div class="scroll-indicator" id="hero-scroll-indicator">
+        <div class="indicator-mouse">
+          <div class="indicator-wheel"></div>
+        </div>
+        <span class="indicator-text">Scroll to explore</span>
+      </div>
+
+      <!-- Narrative Overlay Sections -->
+      <!-- BEAT 1: HERO / INTRO (0% - 15%) -->
+      <section class="narrative-overlay active" id="beat-hero" data-start="0" data-end="15">
+        <div class="overlay-content center-align">
+          <h1 class="hero-title animate-text">Sony WH-1000XM6</h1>
+          <p class="hero-subtitle animate-text">Silence, perfected.</p>
+          <p class="hero-description animate-text">Flagship wireless noise cancelling, re-engineered for a world that never stops.</p>
+        </div>
+      </section>
+
+      <!-- BEAT 2: ENGINEERING REVEAL (15% - 40%) -->
+      <section class="narrative-overlay" id="beat-engineering" data-start="15" data-end="40">
+        <div class="overlay-content left-align">
+          <span class="section-tag font-accent">01 // STRUCTURAL INTEGRITY</span>
+          <h2 class="section-title">Precision-engineered<br>for absolute silence.</h2>
+          <p class="section-body">
+            Custom drivers, sealed acoustic chambers, and optimized airflow deliver studio-grade clarity.
+          </p>
+          <p class="section-body sub-body">
+            Every component is tuned for perfect acoustic balance, deep sub-bass response, and fatigue-free comfort—hour after hour.
+          </p>
+          <div class="component-card-grid">
+            <div class="component-mini-card">
+              <span class="card-num">40mm</span>
+              <span class="card-label">Dome-Type Driver</span>
+            </div>
+            <div class="component-mini-card">
+              <span class="card-num">Magnesium</span>
+              <span class="card-label">Alloy Chassis</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BEAT 3: NOISE CANCELLING & MICROPHONES (40% - 65%) -->
+      <section class="narrative-overlay" id="beat-noise-cancelling" data-start="40" data-end="65">
+        <div class="overlay-content right-align">
+          <span class="section-tag font-accent">02 // ADAPTIVE ISOLATION</span>
+          <h2 class="section-title">Adaptive noise<br>cancelling, redefined.</h2>
+          <ul class="feature-bullets">
+            <li>
+              <strong class="feature-highlight">Multi-Microphone Array:</strong> 
+              Eight precision sensors monitor noise profiles in every direction.
+            </li>
+            <li>
+              <strong class="feature-highlight">Real-Time Synthesis:</strong>
+              Dual V3 proprietary processors run analysis 10,000 times per second.
+            </li>
+            <li>
+              <strong class="feature-highlight">Perfect Isolation:</strong>
+              Plane cabin pressure, city traffic, and ambient voices dissolve instantly.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- BEAT 4: SOUND & UPSCALING (65% - 85%) -->
+      <section class="narrative-overlay" id="beat-sound" data-start="65" data-end="85">
+        <div class="overlay-content left-align">
+          <span class="section-tag font-accent">03 // ACOUSTIC FIDELITY</span>
+          <h2 class="section-title">Immersive, lifelike sound.</h2>
+          <p class="section-body">
+            Ultra-performance custom coils unlock unparalleled detail, depth, and spatial texture in every track.
+          </p>
+          <p class="section-body sub-body">
+            AI-enhanced Edge-DSEE upscaling restores audio harmonics lost in compression, creating a wide, atmospheric soundstage that mirrors the original studio master.
+          </p>
+          <div class="badge-row">
+            <span class="badge-pill">Hi-Res Audio Wireless</span>
+            <span class="badge-pill">LDAC Support</span>
+            <span class="badge-pill">360 Reality Audio</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- BEAT 5: REASSEMBLY & CTA (85% - 100%) -->
+      <section class="narrative-overlay" id="beat-cta" data-start="85" data-end="100">
+        <div class="overlay-content center-align">
+          <h2 class="cta-title">Hear everything.<br>Feel nothing else.</h2>
+          <p class="cta-subtitle">WH-1000XM6. Designed for focus, crafted for comfort.</p>
+          <div class="cta-buttons-container">
+            <button class="primary-btn" id="cta-order-now">Pre-order now</button>
+            <button class="secondary-btn" id="cta-specs-btn">See full specs</button>
+          </div>
+          <span class="cta-microcopy">Available in Matte Black, Platinum Silver, and Sandstone. Free shipping & 2-year warranty included.</span>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Technical Specifications Drawer (Overlay Modal) -->
+  <div id="specs-modal" class="modal-overlay">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 class="modal-title">WH-1000XM6 Technical Specifications</h3>
+        <button class="close-btn" id="close-specs-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="specs-grid">
+          <div class="specs-category">
+            <h4>Audio Performance</h4>
+            <ul>
+              <li><strong>Driver Unit:</strong> 40mm, dome type (CCAW Voice Coil)</li>
+              <li><strong>Frequency Response:</strong> 4 Hz - 40,000 Hz</li>
+              <li><strong>Sensitivity:</strong> 102 dB / mW</li>
+              <li><strong>Impedance:</strong> 48 ohm (1 kHz) (connected via headphone cable)</li>
+              <li><strong>Audio Formats:</strong> SBC, AAC, LDAC</li>
+            </ul>
+          </div>
+          <div class="specs-category">
+            <h4>Noise Cancellation</h4>
+            <ul>
+              <li><strong>Processor:</strong> Dual Custom Sony V3 Audio Processor</li>
+              <li><strong>Microphones:</strong> 8 Beamforming Mics (4 per side)</li>
+              <li><strong>Optimization:</strong> Auto NC Optimizer (based on pressure & wear style)</li>
+              <li><strong>Ambient Sound Mode:</strong> Voice Passthrough & Quick Attention</li>
+            </ul>
+          </div>
+          <div class="specs-category">
+            <h4>Connectivity & Battery</h4>
+            <ul>
+              <li><strong>Bluetooth Version:</strong> 5.4 (LE Audio compatible)</li>
+              <li><strong>Multipoint Connection:</strong> Up to 3 devices simultaneously</li>
+              <li><strong>Battery Life (NC On):</strong> Up to 42 hours</li>
+              <li><strong>Battery Life (NC Off):</strong> Up to 50 hours</li>
+              <li><strong>Quick Charge:</strong> 3 minutes provides up to 5 hours of playback</li>
+            </ul>
+          </div>
+          <div class="specs-category">
+            <h4>Smart Features</h4>
+            <ul>
+              <li><strong>Control:</strong> Capacitive Touch Sensors, Voice Assistant</li>
+              <li><strong>Speak-to-Chat:</strong> Automatic pause when voice detected</li>
+              <li><strong>Wearing Sensor:</strong> Automatic play/pause on remove</li>
+              <li><strong>Weight:</strong> 238 grams (ultra-lightweight structural design)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Bundle -->
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
